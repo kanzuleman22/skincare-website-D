@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PureGlow - Contact & Consultation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">PureGlow</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="skin-quiz.html">Skin Quiz</a>
+      <a href="routine-builder.html">Routine Builder</a>
+      <a href="products.html">All Products</a>
+      <a href="cleansers-toners.html">Cleansers & Toners</a>
+      <a href="serums.html">Serums</a>
+      <a href="moisturizers-spf.html">Moisturizers & SPF</a>
+      <a href="ingredients.html">Ingredients</a>
+      <a href="skin-concerns.html">Skin Concerns</a>
+      <a href="am-pm-guide.html">AM/PM Guide</a>
+      <a href="myths-facts.html">Myths vs Facts</a>
+      <a href="saved-routine.html">Saved Routine</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact & Skincare Consultation</h1>
+    <p>Reach out with a question or book a beginner skincare consultation by selecting your skin concern below.</p>
+<figure class="page-banner">
+  <img src="images/contact-banner.jpg" alt="Skincare consultation setup" style="width: 100%; max-width: 720px; border-radius: 10px;">
+</figure>
+    <section class="form-box">
+      <form onsubmit="submitContactForm(event)">
+        <div class="field">
+          <label for="c-name">Full Name *</label>
+          <input type="text" id="c-name" required>
+        </div>
+
+        <div class="field">
+          <label for="c-email">Email Address *</label>
+          <input type="email" id="c-email" required>
+        </div>
+
+        <div class="field">
+          <label for="c-concern">Primary Skin Concern *</label>
+          <select id="c-concern" required>
+            <option value="">-- Select Concern --</option>
+            <option value="Acne & Blemishes">Acne & Blemishes</option>
+            <option value="Dryness & Dehydration">Dryness & Dehydration</option>
+            <option value="Dark Spots">Dark Spots</option>
+            <option value="Sensitive Skin">Sensitive Skin</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="c-message">Message / Routine Notes *</label>
+          <textarea id="c-message" rows="4" required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Send Request</button>
+      </form>
+    </section>
+
+    <div id="contact-feedback" class="result-box">
+      <p>Form status and confirmation will appear here.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>PureGlow Skincare Hub © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

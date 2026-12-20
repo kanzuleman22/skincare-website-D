@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PureGlow - Customer Reviews</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">PureGlow</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="skin-quiz.html">Skin Quiz</a>
+      <a href="routine-builder.html">Routine Builder</a>
+      <a href="products.html">All Products</a>
+      <a href="cleansers-toners.html">Cleansers & Toners</a>
+      <a href="serums.html">Serums</a>
+      <a href="moisturizers-spf.html">Moisturizers & SPF</a>
+      <a href="ingredients.html">Ingredients</a>
+      <a href="skin-concerns.html">Skin Concerns</a>
+      <a href="am-pm-guide.html">AM/PM Guide</a>
+      <a href="myths-facts.html">Myths vs Facts</a>
+      <a href="saved-routine.html">Saved Routine</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Customer Reviews & Stories</h1>
+    <p>Filter customer testimonials by skin type or submit your own review below.</p>
+
+    <div class="controls">
+      <button type="button" class="btn" onclick="filterReviews('all')">All</button>
+      <button type="button" class="btn btn-light" onclick="filterReviews('oily')">Oily</button>
+      <button type="button" class="btn btn-light" onclick="filterReviews('dry')">Dry</button>
+      <button type="button" class="btn btn-light" onclick="filterReviews('sensitive')">Sensitive</button>
+    </div>
+
+    <div id="reviews-list">
+      <article class="review-card" data-skin="oily">
+        <img src="images/avatar-ayesha.jpg" alt="Ayesha profile photo" style="width: 56px; height: 56px; object-fit: cover; border-radius: 50%;">
+        <div class="stars">★★★★★ (5/5)</div>
+        <h3>Ayesha <span class="tag">oily</span></h3>
+        <p>Cloud Foam Cleanser keeps shine down without leaving my face feeling tight.</p>
+      </article>
+
+      <article class="review-card" data-skin="dry">
+        <img src="images/avatar-bilal.jpg" alt="Bilal profile photo" style="width: 56px; height: 56px; object-fit: cover; border-radius: 50%;">
+        <div class="stars">★★★★☆ (4/5)</div>
+        <h3>Bilal <span class="tag">dry</span></h3>
+        <p>Ceramide Barrier Cream helped my dry cheeks feel comfortable all day.</p>
+      </article>
+
+      <article class="review-card" data-skin="sensitive">
+       
+
+<img src="images/avatar-sana.jpg" alt="Sana profile photo" style="width: 56px; height: 56px; object-fit: cover; border-radius: 50%;">
+
+
+        <div class="stars">★★★★★ (5/5)</div>
+        <h3>Sana <span class="tag">sensitive</span></h3>
+        <p>Rosewater Calm Toner feels soothing and gentle right after washing.</p>
+      </article>
+    </div>
+
+    <section class="form-box">
+      <h2>Add a Review</h2>
+      <form onsubmit="addReview(event)">
+        <div class="field">
+          <label for="rev-name">Your Name</label>
+          <input type="text" id="rev-name" required>
+        </div>
+
+        <div class="field">
+          <label for="rev-skin">Skin Type</label>
+          <select id="rev-skin">
+            <option value="oily">oily</option>
+            <option value="dry">dry</option>
+            <option value="sensitive">sensitive</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="rev-rating">Rating</label>
+          <select id="rev-rating">
+            <option value="5">5 Stars</option>
+            <option value="4">4 Stars</option>
+            <option value="3">3 Stars</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="rev-comment">Review</label>
+          <textarea id="rev-comment" rows="3" required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Post Review</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>PureGlow Skincare Hub © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
